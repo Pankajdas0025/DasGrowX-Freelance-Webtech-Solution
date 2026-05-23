@@ -1,0 +1,12 @@
+
+#databases
+
+database/
+.sql*
+.log
+uploads/
+PHPMailer/
+vendor/
+config.php
+
+
