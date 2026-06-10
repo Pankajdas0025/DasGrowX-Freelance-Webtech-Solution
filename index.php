@@ -130,7 +130,8 @@ include 'includes/header.php';
     </div>
 </section>
 
-<!-- Startup Growth Solutions Section -->
+
+<!-- Startup Growth Solutions Section in Home page-->
 <section class="startup-solutions" style="background: #f8f9fa;">
     <div class="container-fluid">
         <div class="section-title">
